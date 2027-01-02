@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T03:01:31.504Z",
+ "generated_at": "2027-01-02T03:01:37.224Z",
  "year": 2026,
  "basis": "fefc",
  "fefc_total": 4961519777,
- "party_fund_declared": 627876519.01,
+ "party_fund_declared": 627878884.6,
  "parties": [
   {
    "id": 10,
@@ -8102,7 +8102,7 @@
    "name": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
    "fefc_quota": 147895172.4,
    "fefc": {
-    "total": 154916759.45,
+    "total": 154918759.45,
     "female": 48730328.49,
     "count_all": 680,
     "count_female": 319,
@@ -8225,7 +8225,7 @@
      {
       "d": "2026-09-10",
       "f": 1027620,
-      "m": 10570228.69
+      "m": 10572228.69
      },
      {
       "d": "2026-09-11",
